@@ -111,3 +111,25 @@ label.chk{display:flex;align-items:center;gap:.6rem;font-size:.9rem}label.chk in
 .hero-logo{width:100%;height:auto}
 .foot-logo{height:auto}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:3.5rem}.hero-logo{width:min(320px,80%);margin:auto}}
+
+/* portfolio */
+.links{gap:1.1rem}
+@media (max-width:1100px){
+ .menu-btn{display:block}
+ .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 4%}
+ .links.open{display:flex}
+ .links a{padding:.8rem 0;width:100%}
+ .links .btn{width:auto;margin:.5rem 0 1rem}
+}
+.portfolio{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--bg2)}
+.portfolio-preview{display:block;padding:2.5rem 2.5rem 0;background:linear-gradient(135deg,#2d1b3d,#1b2055)}
+.portfolio-preview img{width:min(100%,850px);height:auto;margin:auto;border-radius:8px 8px 0 0;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.portfolio-info{padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.portfolio-info h3{font-size:clamp(1.6rem,2.6vw,2.2rem);margin-bottom:1rem}
+.portfolio-info p:not(.eyebrow){color:var(--mut)}
+.portfolio-info .checks{margin-top:0}
+.portfolio-info .cta-row{margin-top:1.4rem}
+@media (max-width:720px){
+ .portfolio-info{grid-template-columns:1fr;padding:1.3rem;gap:1rem}
+ .portfolio-preview{padding:1rem 1rem 0}
+}
